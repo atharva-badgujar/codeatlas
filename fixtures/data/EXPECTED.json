@@ -1,0 +1,20 @@
+{
+  "comment": "Answer key for data access: function -> entity (store:name) -> operations. Every line is a fact the scanner must find; notSql must find nothing.",
+  "data": [
+    "server/orders.js:listUsers -> prisma:user read",
+    "server/orders.js:createUser -> prisma:user write",
+    "server/orders.js:archiveOrders -> mongoose:Order write",
+    "server/orders.js:archiveOrders -> mongoose:Order read",
+    "server/orders.js:removeInvoice -> sql:invoices delete",
+    "server/orders.js:report -> sql:orders read",
+    "server/orders.js:report -> sql:users read",
+    "server/orders.js:audit -> sql:audit_log write",
+    "server/orders.js:dynamicTable -> sql:${table} read",
+    "py/shop/views.py:list_products -> django:Product read",
+    "py/shop/views.py:drop_old_products -> django:Product delete",
+    "py/shop/views.py:payments -> sqlalchemy:payments read",
+    "py/shop/views.py:refund -> sqlalchemy:payments delete",
+    "py/shop/views.py:raw_totals -> sql:ledger read",
+    "py/shop/views.py:log_event -> mongo:events write"
+  ]
+}

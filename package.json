@@ -1,0 +1,42 @@
+{
+  "name": "codeatlas",
+  "version": "0.1.0",
+  "description": "See how code fits together and check what AI wrote: architecture maps, request flows and change review for TypeScript, JavaScript and Python. Local, read-only, no AI.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "bin": {
+    "codeatlas": "bin/codeatlas.mjs"
+  },
+  "files": [
+    "bin",
+    "dist",
+    "python",
+    "packages/ui/dist",
+    "LICENSE",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "test": "vitest run",
+    "codeatlas": "node bin/codeatlas.mjs",
+    "build": "node scripts/build.mjs",
+    "prepack": "npm run build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "ts-morph": "^24.0.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "esbuild": "^0.28.2",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  }
+}

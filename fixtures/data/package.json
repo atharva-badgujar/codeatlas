@@ -1,0 +1,1 @@
+{ "name": "data-fixture", "private": true, "dependencies": { "@prisma/client": "^5.0.0", "mongoose": "^8.0.0", "knex": "^3.0.0", "pg": "^8.0.0" } }

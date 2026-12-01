@@ -1,0 +1,17 @@
+{
+  "note": "Planted login and access problems, as 'rule file#where'. Findings of certainty 'likely' or 'certain' must match these exactly; 'possible' ones are ignored. server/safe.js is the correct version of the same code and must stay clean.",
+  "authIssues": [
+    "hardcoded-secret py/api.py#read_token",
+    "hardcoded-secret server/app.js#POST /api/login handler",
+    "jwt-unverified py/api.py#read_token",
+    "jwt-unverified server/middleware.js#requireAuth",
+    "login-over-get server/app.js#GET /api/signin",
+    "password-logged server/app.js#POST /api/login handler",
+    "plain-password-compare server/basic.js#checkLogin",
+    "unawaited-check server/app.js#POST /api/login handler",
+    "unprotected-route py/api.py#DELETE /api/py/users/:user_id",
+    "unprotected-route server/app.js#DELETE /api/orders/:id",
+    "user-enumeration server/app.js#POST /api/login handler",
+    "weak-password-hash py/api.py#hash_password"
+  ]
+}

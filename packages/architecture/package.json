@@ -1,0 +1,15 @@
+{
+  "name": "@codeatlas/architecture",
+  "version": "0.0.0",
+  "license": "Apache-2.0",
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "dependencies": {
+    "@codeatlas/core": "*",
+    "dagre": "^0.8.5"
+  },
+  "devDependencies": {
+    "@codeatlas/engine": "*"
+  }
+}

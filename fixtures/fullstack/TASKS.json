@@ -1,0 +1,12 @@
+[
+  { "task": "Late fee calculation is wrong for overdue invoices", "gold": ["server/live_calc.js:computeLateFee"] },
+  { "task": "Creating an invoice should validate the request body before saving", "gold": ["server/handlers.js:createInvoice", "server/handlers.js:buildInvoice"] },
+  { "task": "Fetching a single invoice by id returns undefined for unknown ids", "gold": ["server/handlers.js:getInvoice"] },
+  { "task": "Show invoice totals with currency formatting", "gold": ["server/format.js:formatTotal"] },
+  { "task": "The job total check sums the wrong values", "gold": ["py/services.py:compute_total", "py/jobs.py:start"] },
+  { "task": "Restart every running job", "gold": ["py/services.py:restart_all"] },
+  { "task": "Sending mail from a mailbox should return the message id", "gold": ["server/routes/mail.js:sendMail"] },
+  { "task": "Python service health check reports down", "gold": ["py/app.py:health"] },
+  { "task": "Badge colours are wrong in the shop", "gold": ["shop_ui/badge.js:renderBadge"] },
+  { "task": "Unauthenticated users can create invoices", "gold": ["server/handlers.js:requireAuth", "server/handlers.js:createInvoice"] }
+]

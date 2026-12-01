@@ -1,0 +1,7 @@
+[
+  { "task": "Login accepts a wrong password", "gold": ["server/app.js:POST /api/login handler", "server/app.js:findUser"] },
+  { "task": "Deleting an order does not require the user to be signed in", "gold": ["server/app.js:DELETE /api/orders/:id handler"] },
+  { "task": "Use a slower hash for passwords in the Python API", "gold": ["py/api.py:hash_password"] },
+  { "task": "Read the current user from the bearer token", "gold": ["py/api.py:get_current_user", "py/api.py:read_token"] },
+  { "task": "Registering twice with the same email should fail", "gold": ["server/app.js:POST /api/register handler", "server/app.js:findUser"] }
+]

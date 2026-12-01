@@ -1,0 +1,4 @@
+[
+  { "task": "Number formatting adds the wrong separator", "gold": ["src/util.ts:fmt", "src/legacy.js:legacyFormat"] },
+  { "task": "The run entry point should return the helper value", "gold": ["src/a.ts:run", "src/b.ts:helper"] }
+]

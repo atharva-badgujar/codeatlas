@@ -1,0 +1,87 @@
+{
+  "note": "Planted problems. Findings of certainty 'likely' or 'certain' must match these exactly; 'possible' ones are ignored.",
+  "importCycles": [
+    [
+      "client/src/loadtime/x.ts",
+      "client/src/loadtime/y.ts"
+    ],
+    [
+      "py/jobs.py",
+      "py/services.py"
+    ]
+  ],
+  "unusedFunctions": [
+    "py/services.py#restart_all",
+    "py/services.py#unused_py",
+    "server/handlers.js#orphanHelper",
+    "superseded/old_calc.js#retiredFn"
+  ],
+  "duplicates": [
+    [
+      "admin_ui/badge.js#drawChip",
+      "shop_ui/badge.js#renderBadge"
+    ],
+    [
+      "server/format.js#formatAmount",
+      "server/format.js#formatTotal"
+    ],
+    [
+      "server/live_calc.js#computeLateFee",
+      "superseded/old_calc.js#computeLateFeeOld"
+    ]
+  ],
+  "unmatchedEndpoints": [
+    "GET /api/ghost"
+  ],
+  "httpLinks": [
+    [
+      "GET /api/invoices",
+      "GET /api/invoices"
+    ],
+    [
+      "GET /api/invoices/:param",
+      "GET /api/invoices/:id"
+    ],
+    [
+      "POST /api/invoices",
+      "POST /api/invoices"
+    ],
+    [
+      "GET /api/py/health",
+      "GET /api/py/health"
+    ],
+    [
+      "GET /api/mailboxes",
+      "GET /api/mailboxes"
+    ],
+    [
+      "POST /api/mailboxes/:param/send",
+      "POST /api/mailboxes/:id/send"
+    ]
+  ],
+  "deferredCycles": [
+    [
+      "client/src/deferred/catalog.ts",
+      "client/src/deferred/panel.ts"
+    ]
+  ],
+  "legacyUnused": [
+    "superseded/old_calc.js#retiredFn"
+  ],
+  "legacyDuplicates": [
+    [
+      "server/live_calc.js#computeLateFee",
+      "superseded/old_calc.js#computeLateFeeOld"
+    ]
+  ],
+  "crossAppDuplicates": [
+    [
+      "admin_ui/badge.js#drawChip",
+      "shop_ui/badge.js#renderBadge"
+    ]
+  ],
+  "externalEndpoints": [
+    "POST /oauth/v2/token",
+    "POST /upload/drive/v3/files"
+  ]
+}
